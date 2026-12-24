@@ -2,7 +2,9 @@
 
 My personal portfolio website. I'm an Information Technology student at UiTM, focused on UI/UX design and front-end development.
 
-![Home page of my portfolio, with an ink cartoon of me wearing glasses](images/preview.jpg)
+**Live view: [amierzhafran.netlify.app](https://amierzhafran.netlify.app/)**
+
+[![Home page of my portfolio, with an ink cartoon of me wearing glasses](images/preview.jpg)](https://amierzhafran.netlify.app/)
 
 ## Features
 
